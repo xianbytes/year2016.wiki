@@ -1,6 +1,6 @@
 # 简介:
 Three.js是一个伟大的webGL开源库,它简化了浏览器3D编程,对webGL进行了封装,使得开发者可以直接使用JavaScript在浏览器中创建复杂多变的全景3D场景.
-Three.js官网:https://threejs.org/;
+* * Three.js官网:https://threejs.org/;
 Three.js文档:https://threejs.org/docs/index.html#Manual/Introduction/Creating_a_scene官方文档写的很糙,建议大家多练习,只有coding才能让你真正的了解和掌握Threejs;
 Three.js例子:通过观看Threejs的官方实例,我想你一定会疯狂爱上这个复杂可爱的大家伙.
 Three.js代码托管在github上:https://github.com/mrdoob/three.js/;
@@ -206,9 +206,9 @@ Three.js代码托管在github上:https://github.com/mrdoob/three.js/;
     `addSpotLight();`
     render();
 ## 以上就是three.js的入门内容，我们核心的五步就是：
-1.设置渲染器renderer;
-2.设置摄像机camera;
-3.设置场景scene;
-4.设置光源light;
-5.设置物体object;
-6.执行渲染操作.
+> 1.设置渲染器renderer;
+> 2.设置摄像机camera;
+> 3.设置场景scene;
+> 4.设置光源light;
+> 5.设置物体object;
+> 6.执行渲染操作.
