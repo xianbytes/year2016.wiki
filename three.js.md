@@ -1,8 +1,11 @@
 # 简介:
 Three.js是一个伟大的webGL开源库,它简化了浏览器3D编程,对webGL进行了封装,使得开发者可以直接使用JavaScript在浏览器中创建复杂多变的全景3D场景.
 > Three.js官网:https://threejs.org/;
+
 > Three.js文档:https://threejs.org/docs/index.html#Manual/Introduction/Creating_a_scene官方文档写的很糙,建议大家多练习,只有coding才能让你真正的了解和掌握Threejs;
+
 > Three.js例子:通过观看Threejs的官方实例,我想你一定会疯狂爱上这个复杂可爱的大家伙.
+
 > Three.js代码托管在github上:https://github.com/mrdoob/three.js/;
 
 ## 第一个Three.js例子
@@ -27,13 +30,17 @@ Three.js是一个伟大的webGL开源库,它简化了浏览器3D编程,对webGL�
 `创建一个平面体`
 
 `//着色器`
+
  `var planeGeometry = new THREE.PlaneGeometry(60, 20, 1, 1);`
 `//材质`
+
  `var planeMaterial = new THREE.MeshLambertMaterial({color: 0xffffff});`
 `//生成平面体`
+
  `var plane = new THREE.Mesh(planeGeometry, planeMaterial);`
 
 `//打开阴影效果`
+
  `plane.receiveShadow = true;`
 
 `//设置平面体的位置`
